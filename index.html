@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>スターフラッシュ・デュエル</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game">
+      <header>
+        <h1>✨ スターフラッシュ・デュエル ✨</h1>
+        <p>手札から1枚選んでCPUと勝負！10ラウンド終了時にスコアが高い方の勝利です。</p>
+      </header>
+
+      <section class="status-panel">
+        <div>
+          <h2>ラウンド</h2>
+          <p id="round">1 / 10</p>
+        </div>
+        <div>
+          <h2>あなた</h2>
+          <p id="player-score">0</p>
+        </div>
+        <div>
+          <h2>CPU</h2>
+          <p id="cpu-score">0</p>
+        </div>
+      </section>
+
+      <section class="arena">
+        <article>
+          <h3>あなたの場</h3>
+          <div id="player-play" class="card-slot">?</div>
+        </article>
+        <article>
+          <h3>CPUの場</h3>
+          <div id="cpu-play" class="card-slot">?</div>
+        </article>
+      </section>
+
+      <section>
+        <h3>あなたの手札（クリックして出す）</h3>
+        <div id="hand" class="hand"></div>
+      </section>
+
+      <section class="controls">
+        <button id="new-game">新しいゲーム</button>
+        <p id="message">ゲームを開始しました。カードを1枚選んでください！</p>
+      </section>
+
+      <section class="rules">
+        <h3>ルールのポイント</h3>
+        <ul>
+          <li>カードの数字が高い方が勝利（Aは14として扱います）。</li>
+          <li>勝った側は <strong>2点</strong>、引き分けは両者 <strong>1点</strong>。</li>
+          <li>ハートで勝つとボーナスで <strong>+1点</strong>！</li>
+          <li>10ラウンドでゲーム終了。より高得点を目指そう！</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
